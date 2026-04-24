@@ -1,0 +1,12 @@
+category,file,tokens,agentive,passive,discipline,fragility,body,sentiment
+female_focused,Killing Us Softly 4 (W).txt,7591,0.66,0.0,0.26,0.79,4.22,0.9997
+female_focused,Life with an eating disorder (W).txt,5492,1.09,0.0,0.36,3.1,3.1,0.9975
+female_focused,The Illusionists ( W).txt,6052,0.99,0.0,0.5,0.33,6.28,1.0
+female_focused,The Journey of Anorexia Arley’s Story (W).txt,4209,2.38,0.24,0.95,2.14,3.09,0.9998
+female_focused,Thin (2006) (W).txt,11963,1.5,0.08,0.33,1.17,2.93,1.0
+male_focused,Bigorexia (2020) (M).txt,12926,2.24,0.0,0.85,1.16,7.35,0.9999
+male_focused,I've Eaten Only Mac & Cheese (M).txt,3862,0.78,0.26,0.26,1.81,1.81,1.0
+male_focused,The Billion Dollar Black Market Steroids (M).txt,7164,0.84,0.14,0.84,0.56,3.49,1.0
+male_focused,The Eating Disorder He Hid For 20 Years (M).txt,8224,2.31,0.0,1.82,4.38,4.38,0.9991
+male_focused,Understanding Eating Disorders in Men (M).txt,4349,2.07,0.0,1.38,0.69,0.69,0.9995
+mixed,Body Dysmorphia The Hidden Epidemic (M & W).txt,8841,1.58,0.0,1.47,1.58,14.03,1.0
